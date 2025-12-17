@@ -1,4 +1,6 @@
-Markdown é um arquivo de texto simples. Este texto é convertido para HTML para visualização. Este, por exemplo, é um parágrafo.
+# Exemplos usando a sintaxe básica do Markdown
+
+Markdown é escrito em um arquivo de texto puro. Esse texto é convertido para HTML para visualização. Este, por exemplo, é um parágrafo.
 
 Um novo parágrafo é criado com uma linha em branco entre dois blocos de texto. 
 
@@ -8,7 +10,7 @@ Terceiro parágrafo, etc...
 ## nível 2
 ### nível 3
 
-E assim por diante é o nível 6
+E assim por diante até o nível 6
 
 ## Listas 
 
@@ -84,11 +86,20 @@ Sintaxe:
 
 Assim carregamos a imagem e inserimos no texto.
 
-## Caixas de destaque
+## Blocos de citação
 
-Caixas de destaque são usadas para chamar atenção do leitor.
+Blocos de citação são usados para citações e também como "caixas de destaque" para chamar atenção do leitor.
 
-Exemplo
+Exemplo, como citação:
+
+> Se as coisas são difíceis<br>
+> não é razão para não querê-las<br>
+> Que tristes os caminhos<br>
+> não fosse a presença distante das estrelas
+>
+> -- Mario Quintana
+
+Ou como destaque:
 
 > Este texto é importante. Você deveria ler com mais atenção!
 
